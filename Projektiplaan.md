@@ -1,6 +1,9 @@
 (tekse kursuse lehelt)Githubi wiki võimalusi kasutades dokumenteerige järgnev
 
 *Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada
+-InfinityFree majutaja andmebaaside jms jaoks? XAMPP 7.0.27 ühildub General PHP Info versiooniga InfinityFree'st.
+-CodeIgnite'i mainframe?
+-
 
 *Meeskonna ja rolli kirjeldus: Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt? Kes on projekti juht? Või eksperimenteerite ilma juhita? Kuidas jaotate ülesandeid? Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?
 
