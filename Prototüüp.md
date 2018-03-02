@@ -1,5 +1,5 @@
 esimene
-![](https://github.com/simonss/m0llusk/blob/master/prototyyp/vaade1.jpg)
+![n](https://github.com/simonss/m0llusk/blob/master/prototyyp/vaade1.jpg)
 
 teine
 ![](https://github.com/simonss/m0llusk/blob/master/prototyyp/vaade2.jpg)
