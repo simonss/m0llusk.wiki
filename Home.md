@@ -1,5 +1,4 @@
-# paevakad
-Tere tulemast veebirakenduse **paevakad** wikilehele! 
+# paevakad 
 **paevakad** on veebirakenduse projekt, mis võimaldab vastavalt valitud asukohale näha päevapakkumisi erinevates kohvikutes/restoranides/pubides jne. Veebilehe külastajatel on võimalus luua endale kasutaja nime ja parooliga. Kasutajad saavad endale nupu abil lisada lemmikuid ning koostada nendest meelepärasemate söögikohtade listi, mille abil saab hõlpsasti päevapakkumisi jälgida. Lisaks saab söögikohti 5-tärni süsteemis ka hinnata.
 
 # Sisujuht
