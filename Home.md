@@ -1,5 +1,20 @@
-Welcome to the m0llusk wiki!
+# paevakad
+***
+Tere tulemast veebirakenduse **paevakad** wikilehele! 
+***
+**paevakad** on veebirakenduse projekt, mis võimaldab vastavalt valitud asukohale näha päevapakkumisi erinevates kohvikutes/restoranides/pubides jne. Veebilehe külastajatel on võimalus luua endale kasutaja nime ja parooliga. Kasutajad saavad endale nupu abil lisada lemmikuid ning koostada nendest meelepärasemate söögikohtade listi, mille abil saab hõlpsasti päevapakkumisi jälgida. Lisaks saab söögikohti 5-tärni süsteemis ka hinnata.
 
-siia tuleb panna ???
+# Sisujuht
+***
+[1. Etapp](https://github.com/simonss/m0llusk/wiki/1.-Etapp)
+[2. Etapp](https://github.com/simonss/m0llusk/wiki/2.-Etapp)
+[3. Etapp](https://github.com/simonss/m0llusk/wiki/3.-Etapp)
+[4. Etapp](https://github.com/simonss/m0llusk/wiki/4.-Etapp)
+[5. Etapp](https://github.com/simonss/m0llusk/wiki/5.-Etapp)
+[6. Etapp](https://github.com/simonss/m0llusk/wiki/6.-Etapp)
 
-[Prototüüp](https://github.com/simonss/m0llusk/wiki/Protot%C3%BC%C3%BCp)
+Liikmed
+***
+Renee Kroon
+Kristina Meister
+Siim-Sander Sägi
