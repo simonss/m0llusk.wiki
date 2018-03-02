@@ -12,3 +12,5 @@
 
 
 Projekti plaaniga hindate, mis funktsionaalsus võiks olla mis etapiks tehtud. Oodatav on, et teie ennustused on väga suure veaga - teil puudub ju eelnev kogemus vastavate hinnangute andmisel. Projekti lõpus saate te oma hinnangutele tagasi vaadata ning omad järeldused teha. Planeerimisel on abiks majandusteadustes planeerimisel kasutatava Pareto reegli või selle lihtsustuste järgimine. Tiheda tähtaegade kuid paindliku funktsionaalsusega projektides on otstarbekas järgida väledaid projektihaldusmetoodikaid nagu Scrum.
+
+[Prototüüp](https://github.com/simonss/m0llusk/wiki/Protot%C3%BC%C3%BCp)
