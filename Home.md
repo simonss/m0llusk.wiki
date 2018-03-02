@@ -1,6 +1,5 @@
 # paevakad 
 **paevakad** on veebirakenduse projekt, mis võimaldab vastavalt valitud asukohale näha päevapakkumisi erinevates kohvikutes/restoranides/pubides jne. Veebilehe külastajatel on võimalus luua endale kasutaja nime ja parooliga. Kasutajad saavad endale nupu abil lisada lemmikuid ning koostada nendest meelepärasemate söögikohtade listi, mille abil saab hõlpsasti päevapakkumisi jälgida. Lisaks saab söögikohti 5-tärni süsteemis ka hinnata.
-
 # Sisujuht
 [1. Etapp](https://github.com/simonss/m0llusk/wiki/1.-Etapp)  
 [2. Etapp](https://github.com/simonss/m0llusk/wiki/2.-Etapp)  
@@ -8,7 +7,7 @@
 [4. Etapp](https://github.com/simonss/m0llusk/wiki/4.-Etapp)  
 [5. Etapp](https://github.com/simonss/m0llusk/wiki/5.-Etapp)  
 [6. Etapp](https://github.com/simonss/m0llusk/wiki/6.-Etapp)
-Liikmed
-Renee Kroon
-Kristina Meister
-Siim-Sander Sägi
+# Liikmed
+Renee Kroon  
+Kristina Meister  
+Siim-Sander Sägi  
