@@ -14,3 +14,4 @@ Otsingu leht peale otsingu tegemist
 Valides mingi toidukoha nime näidatakse selle pakkumisi ja üldist informatsiooni
 
 ![](https://github.com/simonss/m0llusk/blob/master/prototyyp/vaade1.jpg)
+ 
