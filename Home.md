@@ -3,15 +3,10 @@
 
 # Sisujuht
 [1. Etapp](https://github.com/simonss/m0llusk/wiki/1.-Etapp) 
-
 [2. Etapp](https://github.com/simonss/m0llusk/wiki/2.-Etapp) 
-
 [3. Etapp](https://github.com/simonss/m0llusk/wiki/3.-Etapp) 
-
 [4. Etapp](https://github.com/simonss/m0llusk/wiki/4.-Etapp) 
-
 [5. Etapp](https://github.com/simonss/m0llusk/wiki/5.-Etapp) 
-
 [6. Etapp](https://github.com/simonss/m0llusk/wiki/6.-Etapp)
 
 Liikmed
