@@ -2,7 +2,7 @@
 
 ...
 
-![esimene ja neljas on jpg](https://github.com/simonss/m0llusk/blob/master/prototyyp/vaade13.png)
+![esimene ja neljas on jpg](https://github.com/simonss/m0llusk/blob/master/prototyyp/vaade3.png)
 
 siia võib iga pildi kohta midagi kirjutada ka 
 
