@@ -50,6 +50,6 @@
 * lahendusvõtted/ülesanded: 89.6p
 * jooksvalt kontrollitavad: 72p
 * funktsionaalsus: pole päris kindel kuidas funktsionalsuse eest punkte jaotatakse
-Kokku: 161.6p + ?p
+**Kokku:** 161.6p + ?p
 
 
