@@ -1,4 +1,7 @@
-### Kokku:
+1-punktise võtte esitamine 2. etapil annab 1.4 punkti
+1-punktise võtte esitamine 3. etapil annab 1.2 punkti 
+3-punktise võtte esitamine 2. etapil annab 3.6 punkti
+3-punktise võtte esitamine 3. etapil annab 4.2 punkti 
 
 ### 1. etapp
 * Rakenduse koodirepositooriumi üles seadmine (1p)
@@ -6,33 +9,34 @@
 * Projektiplaan (5p)
 ### 2. etapp
 * Rakenduse ülesseadmine testkeskkonda (5p)
-### 3. Lihtsad võtted (1p/võte):
-* Andmete salvestamine andmebaasi
-* Andmebaasi andmete esitamine (sh. JOIN lause) 
-* Agregeeritud andmete esitamine
-* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust)  
-* Leheosade hilisem laadimine
-* interaktiivne ehk rakendusesisene abiinfo
-* AJAX viited (bookmarks)
-* XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)
-* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
-* CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
-* Automaatteavitus
-* Faililaadimisevorm
-### 4. Keskmise keerukusega võtted (3p/võte):
-* Andmete surumine (st. data push)
-* Pangalingi kasutamine
-* Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
-* AJAX kasutamine
-* Veebilehel sisu esitamine kaardil
-* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
-* mitmekeelne kasutajaliides
-* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
-* Otsingumootoritele optimeerimine
-### 5. Keerukamad võtted (6p/võte)
-* Autentimine (ID-kaart või Smart ID)
-* Külastajate statistika kogumine
+* Andmete salvestamine andmebaasi (1.4p)
+* Andmebaasi andmete esitamine (sh. JOIN lause) (1.4p)
+* Agregeeritud andmete esitamine (1.4p)
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1.4p)
+* Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (4.2p)
+* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (4.2p)
+* mitmekeelne kasutajaliides (4.2p)
+### 3. etapp
+* Leheosade hilisem laadimine (1.2p)
+* interaktiivne ehk rakendusesisene abiinfo (1.2p)
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1.2p)
+* AJAX viited (bookmarks) (1.2p)
+* AJAX kasutamine (3.6p)
+* Veebilehel sisu esitamine kaardil (3.6p)
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3.6p)
+### 4. etapp
+* XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (1p)
+* CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1p)
+* Automaatteavitus (1p)
+* Faililaadimisevorm (1p)
+* Andmete surumine (st. data push) (3p)
+* Pangalingi kasutamine (?) (3p)
+* Otsingumootoritele optimeerimine (3p)
+* Külastajate statistika kogumine (6p)
+### 5. etapp
+* Autentimine (ID-kaart või Smart ID) (?) (4.8p)
+* varuaeg ootamatustega tegelemmiseks
 ### 6. etapp
-* Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (6p)
+* Päringute arvu ja mahu piiramine (6p)
 * Automaattestid (6p)
 * Jõudlustestid (6p)
