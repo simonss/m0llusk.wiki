@@ -1,7 +1,11 @@
- 1-punktise võtte esitamine 2. etapil annab 1.4 punkti
- 1-punktise võtte esitamine 3. etapil annab 1.2 punkti 
- 3-punktise võtte esitamine 2. etapil annab 3.6 punkti
- 3-punktise võtte esitamine 3. etapil annab 4.2 punkti 
+
+1-punktise võtte esitamine 2. etapil annab 1.4 punkti
+
+1-punktise võtte esitamine 3. etapil annab 1.2 punkti 
+
+3-punktise võtte esitamine 2. etapil annab 3.6 punkti
+
+3-punktise võtte esitamine 3. etapil annab 4.2 punkti 
 
 ### 1. etapp
 * Rakenduse koodirepositooriumi üles seadmine (1p)
