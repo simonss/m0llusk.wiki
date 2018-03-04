@@ -1,3 +1,7 @@
+## Avaleht?
+Oleks lahe, kui saaks teha sellise avalehe, kus avaneb esimesena kaart, kust saad valida linna, kuid pole kindel, kas suudame seda ilusti teostada :)
+![](https://github.com/simonss/m0llusk/blob/master/Protot%C3%BC%C3%BCp/Kaart.png)
+
 ## **Avaleht**
 ![](https://github.com/simonss/m0llusk/blob/master/Protot%C3%BC%C3%BCp/Avaleht.PNG)
 
