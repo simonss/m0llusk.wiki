@@ -1,5 +1,5 @@
 # paevakad 
-**paevakad** on veebirakenduse projekt, mis võimaldab vastavalt valitud asukohale näha päevapakkumisi erinevates kohvikutes/restoranides/pubides jne. Veebilehe külastajatel on võimalus luua endale kasutajanime ja parooliga. Kasutajad saavad endale nupu abil lisada lemmikuid ning koostada nendest meelepärasemate söögikohtade listi, mille abil saab hõlpsasti päevapakkumisi jälgida. Lisaks saab söögikohti 5-tärni süsteemis ka hinnata. Veebilehel on ka toidukohtade kasutajad, kes saavad uusi toite lisada ning olemasolevaid redigeerida. 
+**paevakad** on veebirakenduse projekt, mis võimaldab vastavalt valitud asukohale näha päevapakkumisi erinevates kohvikutes/restoranides/pubides jne. Veebilehe külastajatel on võimalus luua endale kasutaja kasutajanime ja parooliga. Kasutajad saavad endale nupu abil lisada lemmikuid ning koostada nendest meelepärasemate söögikohtade listi, mille abil saab hõlpsasti päevapakkumisi jälgida. Lisaks saab söögikohti 5-tärni süsteemis ka hinnata. Veebilehel on ka toidukohtade kasutajad, kes saavad uusi toite lisada ning olemasolevaid redigeerida. 
 
 # Sisujuht
 [1. Etapp](https://github.com/simonss/m0llusk/wiki/1.-Etapp)  
