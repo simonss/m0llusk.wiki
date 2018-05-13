@@ -1,6 +1,6 @@
-Automaattestid on kirjutatud java-s Selenium WebDriver'i abiga
+Automaattestid on kirjutatud java-s Selenium WebDriver'i abiga.
 
-Testide fail asub [siin](https://github.com/simonss/m0llusk/blob/master/automaattestid/PaevakadTest.java)
+Testide fail asub [siin](https://github.com/simonss/m0llusk/blob/master/automaattestid/PaevakadTest.java).
 
 Testitud funktsionaalsused:
 * Sisse ja välja logimine (kohaliku kasutajaga, mitte google'i abil)
