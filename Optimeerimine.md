@@ -30,7 +30,7 @@ PageSpeed Insights optimeerimissoovitused:
 ### Reduce server response time
 
 ### Enable compression
-application/.htaccess faili muutsin
+application/.htaccess faili muutsin  
 Lehe külastajale saadetavad andmed pakitakse enne kokku, mis vähendab lehe laadimisaega. Kokkupakkimine on teostatud .htaccess faili GZip implementatsiooniga:  
 ```
 <ifModule mod_gzip.c>
@@ -44,6 +44,16 @@ mod_gzip_item_exclude mime ^image/.*
 mod_gzip_item_exclude rspheader ^Content-Encoding:.*gzip.*
 </ifModule>
 ```
+Muutused peale lahendust:
+* Avaleht: Mobile (72), Desktop (84)
+* Täna (Tartu): Mobile (71), Desktop (85)
+* Täna (Tallinn): Mobile (73), Desktop (86)
+* Homme: Mobile (73), Desktop (85)
+* Statistika: Mobile (72), Desktop (84)
+* Login: Mobile (73), Desktop (86)
+* Lemmikud: Mobile (73), Desktop (86)
+* Andmed: Mobile (71), Desktop (85)
+* Sinu toidud: Mobile (68), Desktop (86)
 
 ### Minify JavaScript, HTML & CSS
 
