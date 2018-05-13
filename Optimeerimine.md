@@ -1,5 +1,3 @@
-Analüüsimiseks kasutasime Google PageSpeed Insights'i.
-
 PageSpeed Insights hinnangud enne optimeerimist:
 * Avaleht: Mobile (72), Desktop (84)
 * Täna (Tartu): Mobile (71), Desktop (85)
