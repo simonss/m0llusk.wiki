@@ -19,7 +19,8 @@ PageSpeed Insights optimeerimissoovitused:
 * Minify JavaScript, HTML & CSS
 * Prioritize visible content
 
-### Eliminate render-blocking Javascript and CSS in above-the-fold content
+### Eliminate render-blocking Javascript in above-the-fold content
+Lehe sisu kuvatakse, jättes .js failid taustale laadima. Teostatud defer-atribuudi lisamisega script-parameetritele.
 
 ### Leverage browser caching
 Staatilised ressursid hoitakse mälus fikseeritud aja serveri poolt, et külastaja neid iga kord uuesti küsima ei peaks. Saavutatud järgmise mooduli implementeerimisega .htaccess faili abil:
@@ -57,6 +58,7 @@ GTmetrix testiga paranes 'Leverage browser caching' ca 10%, seega märgatavalt.
 ### Enable compression
 Lehe külastajale saadetavad andmed pakitakse enne kokku, mis vähendab lehe laadimisaega. Kokkupakkimine on teostatud GZip implementatsiooniga .htaccess-is:  
 ```
+#COMPRESS FILES
 <ifModule mod_gzip.c>
 mod_gzip_on Yes
 mod_gzip_dechunk Yes
@@ -67,6 +69,7 @@ mod_gzip_item_include mime ^application/x-javascript.*
 mod_gzip_item_exclude mime ^image/.*
 mod_gzip_item_exclude rspheader ^Content-Encoding:.*gzip.*
 </ifModule>
+#COMPRESS FILES
 ```
 Muutused peale lahendust (võrreldes optimiseerimiseelsetega):
 * Avaleht: Mobile (+1), Desktop (+3)
