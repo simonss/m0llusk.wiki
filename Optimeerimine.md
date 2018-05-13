@@ -55,7 +55,7 @@ Muutused peale lahendust:
 * Andmed: Mobile (+2), Desktop (+1)
 * Sinu toidud: Mobile (+3), Desktop (+0)
 
-Kuna 000webhost pakub kokkupakkimisteenust vaikimisi text/html sisule ning ilmselt ei luba selle override'imist, siis ei olid muutused praktiliselt olematud. Chrome'i DevTools abil on näha, et kokkupakkimine toimub.
+Kuna 000webhost pakub kokkupakkimisteenust vaikimisi text/html sisule ning ilmselt ei luba selle ülekirjutamist, siis olid muutused praktiliselt olematud. Chrome'i DevTools abil on näha, et kokkupakkimine toimub.
 
 ### Minify JavaScript, HTML & CSS
 
