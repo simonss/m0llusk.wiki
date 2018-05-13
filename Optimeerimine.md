@@ -91,7 +91,9 @@ Muutused peale lahendust (võrreldes optimiseerimiseelsetega):
 
 Kuna 000webhost pakub kokkupakkimisteenust vaikimisi text/html sisule ning ilmselt ei luba selle ülekirjutamist, siis olid muutused praktiliselt olematud. Chrome'i DevTools abil on näha, et kokkupakkimine toimub. Kokkupakkimisel tehakse enamus tööst juba ära, ning antud failide minify'miseks pole vaid paari-kilobaidisel muutusel vajadust. GTmetrix tööriistaga on antud võtte hindeks samuti juba 99/100.
 
-*********************************
+
+***
+
 ### Hinnang peale optimiseerimist
 * Avaleht: Mobile (73), Desktop (88)
 * Täna (Tartu): Mobile (73), Desktop (88)
