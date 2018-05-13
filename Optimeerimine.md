@@ -23,17 +23,17 @@ PageSpeed Insights optimeerimissoovitused:
 * Minify JavaScript, HTML & CSS
 * Prioritize visible content
 
-## Eliminate render-blocking Javascript and CSS in above-the-fold content
+### Eliminate render-blocking Javascript and CSS in above-the-fold content
 
-## Leverage browser caching
+### Leverage browser caching
 
-## Reduce server response time
+### Reduce server response time
 
-## Enable compression
+### Enable compression
 
-## Minify JavaScript, HTML & CSS
+### Minify JavaScript, HTML & CSS
 
-## Prioritize visible content
+### Prioritize visible content
 
 
 
