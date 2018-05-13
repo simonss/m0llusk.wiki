@@ -22,12 +22,40 @@ PageSpeed Insights optimeerimissoovitused:
 ### Eliminate render-blocking Javascript and CSS in above-the-fold content
 
 ### Leverage browser caching
+Staatilised ressursid hoitakse mälus fikseeritud aja serveri poolt, et külastaja neid iga kord uuesti küsima ei peaks. Saavutatud järgmise mooduli implementeerimisega .htaccess faili abil:
+```
+#EXPIRES HEADER CACHING
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpg "access plus 1 month"
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/gif "access plus 1 month"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType text/css "access plus 1 month"
+ExpiresByType application/pdf "access plus 1 month"
+ExpiresByType text/javascript "access plus 1 month"
+ExpiresByType image/x-icon "access plus 1 year"
+ExpiresDefault "access plus 1 weeks"
+</IfModule>
+#EXPIRES HEADER CACHING
+```
+Muutused peale lahendust (võrreldes optimiseerimiseelsetega):
+* Avaleht: Mobile (+0), Desktop (+1)
+* Täna (Tartu): Mobile (+0), Desktop (+3)
+* Täna (Tallinn): Mobile (+0), Desktop (+1)
+* Homme: Mobile (+0), Desktop (+2)
+* Statistika: Mobile (+0), Desktop (+0)
+* Login: Mobile (+4), Desktop (+2)
+* Lemmikud: Mobile (+0), Desktop (+2)
+* Andmed: Mobile (+0), Desktop (+3)
+* Sinu toidud: Mobile (+5), Desktop (+1)
+
+GTmetrix testiga paranes 'Leverage browser caching' ca 10%
 
 ### Reduce server response time
 
 ### Enable compression
-application/.htaccess faili muutsin  
-Lehe külastajale saadetavad andmed pakitakse enne kokku, mis vähendab lehe laadimisaega. Kokkupakkimine on teostatud .htaccess faili GZip implementatsiooniga:  
+Lehe külastajale saadetavad andmed pakitakse enne kokku, mis vähendab lehe laadimisaega. Kokkupakkimine on teostatud GZip implementatsiooniga .htaccess-is:  
 ```
 <ifModule mod_gzip.c>
 mod_gzip_on Yes
@@ -40,7 +68,7 @@ mod_gzip_item_exclude mime ^image/.*
 mod_gzip_item_exclude rspheader ^Content-Encoding:.*gzip.*
 </ifModule>
 ```
-Muutused peale lahendust:
+Muutused peale lahendust (võrreldes optimiseerimiseelsetega):
 * Avaleht: Mobile (+1), Desktop (+3)
 * Täna (Tartu): Mobile (+2), Desktop (+1)
 * Täna (Tallinn): Mobile (+0), Desktop (+0)
