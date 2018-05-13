@@ -32,8 +32,8 @@ PageSpeed Insights optimeerimissoovitused:
 ### Enable compression
 application/.htaccess faili muutsin
 Lehe külastajale saadetavad andmed pakitakse enne kokku, mis vähendab lehe laadimisaega. Kokkupakkimine on teostatud .htaccess faili GZip implementatsiooniga:  
-` <ifModule mod_gzip.c>
-mod_gzip_on Yes
+` <ifModule mod_gzip.c>  
+mod_gzip_on Yes  
 mod_gzip_dechunk Yes
 mod_gzip_item_include file .(html?|txt|css|js|php|pl)$
 mod_gzip_item_include handler ^cgi-script$
