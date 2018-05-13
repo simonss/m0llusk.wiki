@@ -1,15 +1,15 @@
 Analüüsimiseks kasutasime Google PageSpeed Insights'i.
 
 PageSpeed Insights hinnangud enne optimeerimist:
-* Avaleht: Mobile (72), Desktop (84) : https://paevakad1.000webhostapp.com/
-* Täna (Tartu): Mobile (71), Desktop (85) : https://paevakad1.000webhostapp.com/index.php/Home#Tartu
-* Täna (Tallinn): Mobile (73), Desktop (86) : https://paevakad1.000webhostapp.com/index.php/Home#Tallinn
-* Homme: Mobile (73), Desktop (85) : https://paevakad1.000webhostapp.com/index.php/Home/homme
-* Statistika: Mobile (72), Desktop (84) : https://paevakad1.000webhostapp.com/index.php/Home/statistika
-* Login: Mobile (73), Desktop (86) : https://paevakad1.000webhostapp.com/index.php/Home/login
-* Lemmikud: Mobile (73), Desktop (86) : https://paevakad1.000webhostapp.com/index.php/Home/favs
-* Andmed: Mobile (71), Desktop (85) : https://paevakad1.000webhostapp.com/index.php/Home/user
-* Sinu toidud: Mobile (68), Desktop (86) : https://paevakad1.000webhostapp.com/index.php/Home/foods
+* Avaleht: Mobile (72), Desktop (84)
+* Täna (Tartu): Mobile (71), Desktop (85)
+* Täna (Tallinn): Mobile (73), Desktop (86)
+* Homme: Mobile (73), Desktop (85)
+* Statistika: Mobile (72), Desktop (84)
+* Login: Mobile (73), Desktop (86)
+* Lemmikud: Mobile (73), Desktop (86)
+* Andmed: Mobile (71), Desktop (85)
+* Sinu toidud: Mobile (68), Desktop (86)
 
 PageSpeed Insights optimeerimissoovitused:
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content
