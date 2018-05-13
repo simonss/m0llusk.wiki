@@ -13,7 +13,7 @@ PageSpeed Insights hinnangud enne optimeerimist:
 * Login: Mobile (73), Desktop (86) : https://paevakad1.000webhostapp.com/index.php/Home/login
 * Lemmikud: Mobile (73), Desktop (86) : https://paevakad1.000webhostapp.com/index.php/Home/favs
 * Andmed: Mobile (71), Desktop (85) : https://paevakad1.000webhostapp.com/index.php/Home/user
-* Sinu toidud: Mobile (68), Desktop (100) : https://paevakad1.000webhostapp.com/index.php/Home/foods
+* Sinu toidud: Mobile (68), Desktop (86) : https://paevakad1.000webhostapp.com/index.php/Home/foods
 
 PageSpeed Insights optimeerimissoovitused:
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content
@@ -30,6 +30,18 @@ PageSpeed Insights optimeerimissoovitused:
 ### Reduce server response time
 
 ### Enable compression
+application/.htaccess faili muutsin
+Lehe külastajale saadetavad andmed pakitakse enne kokku, mis vähendab lehe laadimisaega. Kokkupakkimine on teostatud .htaccess faili järgnevate ridade lisamisel:
+> <ifModule mod_gzip.c>
+mod_gzip_on Yes
+mod_gzip_dechunk Yes
+mod_gzip_item_include file .(html?|txt|css|js|php|pl)$
+mod_gzip_item_include handler ^cgi-script$
+mod_gzip_item_include mime ^text/.*
+mod_gzip_item_include mime ^application/x-javascript.*
+mod_gzip_item_exclude mime ^image/.*
+mod_gzip_item_exclude rspheader ^Content-Encoding:.*gzip.*
+</ifModule>
 
 ### Minify JavaScript, HTML & CSS
 
