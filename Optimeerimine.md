@@ -45,15 +45,17 @@ mod_gzip_item_exclude rspheader ^Content-Encoding:.*gzip.*
 </ifModule>
 ```
 Muutused peale lahendust:
-* Avaleht: Mobile (72), Desktop (84)
-* Täna (Tartu): Mobile (71), Desktop (85)
-* Täna (Tallinn): Mobile (73), Desktop (86)
-* Homme: Mobile (73), Desktop (85)
-* Statistika: Mobile (72), Desktop (84)
-* Login: Mobile (73), Desktop (86)
-* Lemmikud: Mobile (73), Desktop (86)
-* Andmed: Mobile (71), Desktop (85)
-* Sinu toidud: Mobile (68), Desktop (86)
+* Avaleht: Mobile (+1), Desktop (+3)
+* Täna (Tartu): Mobile (+2), Desktop (+1)
+* Täna (Tallinn): Mobile (+0), Desktop (+0)
+* Homme: Mobile (+0), Desktop (+0)
+* Statistika: Mobile (+0), Desktop (+1)
+* Login: Mobile (+3), Desktop (+0)
+* Lemmikud: Mobile (+0), Desktop (+0)
+* Andmed: Mobile (+2), Desktop (+1)
+* Sinu toidud: Mobile (+3), Desktop (+0)
+
+Kuna 000webhost pakub kokkupakkimisteenust vaikimisi text/html sisule ning ilmselt ei luba selle override'imist, siis ei olid muutused praktiliselt olematud. Chrome'i DevTools abil on näha, et kokkupakkimine toimub.
 
 ### Minify JavaScript, HTML & CSS
 
