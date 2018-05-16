@@ -5,3 +5,4 @@ Tegime jõudlustestid algselt JMeteris, kuid kahjuks ei teinud ta Webhostiga koo
 Testi pikkus oli 5 minutit ning maksimaalne kasutajate arv korraga lehel oli 25. Maksimaalne arv requeste sekundis oli 31.02 r/s. Kõige kauem võttis aega main.css-i laadimisega. 
 
 ![](https://www.upload.ee/image/8444668/graaf.PNG)
+![](https://www.upload.ee/image/8445536/Hoiva.PNG)
