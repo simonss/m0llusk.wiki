@@ -7,7 +7,8 @@
 [3. Etapp](https://github.com/simonss/m0llusk/wiki/3.-Etapp)  
 [4. Etapp](https://github.com/simonss/m0llusk/wiki/4.-Etapp)  
 [5. Etapp](https://github.com/simonss/m0llusk/wiki/5.-Etapp)  
-[6. Etapp](https://github.com/simonss/m0llusk/wiki/6.-Etapp)
+[6. Etapp](https://github.com/simonss/m0llusk/wiki/6.-Etapp)  
+[7. Etapp](https://github.com/simonss/m0llusk/wiki/7.-Etapp)
 # Liikmed
 Renee Kroon  
 Kristina Meister  
